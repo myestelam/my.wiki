@@ -1,1 +1,1 @@
-Welcome to the my wiki!
+به ویکی استعلام من خوش آمدید
